@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Facebook Login Page</title>
+
+    <style>
+
+        body {
+            margin: 0;
+            font-family: Arial;
+            overflow-x: hidden;
+        }
+
+        .container {
+            width: 1640px;
+            font-size: 0;
+        }
+
+        .left-section {
+            width: 900px;
+            height: 780px;
+
+            background-color: gray;
+            color: white;
+
+            text-align: center;
+            padding-top: 150px;
+
+            box-sizing: border-box;
+
+            display: inline-block;
+            vertical-align: top;
+
+            font-size: 16px;
+        }
+
+        .qr-code {
+            width: 220px;
+            height: 220px;
+
+            padding: 10px;
+            background-color: white;
+
+            border-radius: 20px;
+        }
+
+        .left-section p {
+            line-height: 22px;
+            margin-top: 25px;
+        }
+
+        .right-section {
+            width: 740px;
+            height: 780px;
+
+            text-align: center;
+
+            padding: 110px 60px;
+
+            box-sizing: border-box;
+
+            display: inline-block;
+            vertical-align: top;
+
+            font-size: 16px;
+        }
+
+
+        .facebook-logo {
+            width: 45px;
+            height: 45px;
+
+            background-color: #0866ff;
+            color: white;
+
+            border-radius: 50%;
+
+            font-size: 40px;
+            font-weight: bold;
+
+            margin: auto;
+            margin-bottom: 20px;
+        }
+
+
+        .right-section h3 {
+            font-size: 20px;
+            margin-bottom: 25px;
+        }
+
+        input {
+            width: 620px;
+            height: 65px;
+
+            padding: 18px;
+            margin-top: 10px;
+
+            border: 1px solid lightgray;
+            border-radius: 15px;
+
+            font-size: 16px;
+
+            box-sizing: border-box;
+        }
+
+
+        .login-btn {
+            width: 620px;
+            height: 50px;
+
+            margin-top: 15px;
+
+            background-color: #0866ff;
+            color: white;
+
+            border: none;
+            border-radius: 30px;
+
+            font-size: 17px;
+
+        }
+
+
+        .forgot {
+            display: block;
+
+            margin-top: 25px;
+
+            text-decoration: none;
+            color: black;
+
+            font-size: 16px;
+        }
+
+
+        .create-btn {
+            width: 620px;
+            height: 50px;
+
+            margin-top: 70px;
+
+            background-color: white;
+            color: #0866ff;
+
+            border: 1px solid #0866ff;
+            border-radius: 30px;
+
+            font-size: 17px;
+
+            cursor: pointer;
+        }
+
+        .meta {
+            margin-top: 25px;
+            font-size: 20px;
+        }
+
+        .meta-symbol {
+            color: #0866ff;
+            font-size: 28px;
+            font-weight: 900;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="left-section">
+
+            <h3>Logged in on your phone?</h3>
+
+            <img
+                src="https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=FacebookLoginDemo"
+                class="qr-code"
+                alt="QR Code"
+            >
+
+            <p>
+                Scan the QR code with your<br>
+                phone's camera and enter this<br>
+                code.
+            </p>
+
+            <h2>BWM-FMV-TJQN</h2>
+
+        </div>
+
+
+        <div class="right-section">
+
+            <div class="facebook-logo">f</div>
+
+            <h3>Log in to Facebook</h3>
+
+            <form onsubmit="return false;">
+
+                <input
+                    type="text"
+                    placeholder="Email address or mobile number"
+                >
+
+                <input
+                    type="password"
+                    placeholder="Password"
+                >
+
+                <button type="button" class="login-btn">
+                    Log in
+                </button>
+
+            </form>
+
+            <a href="#" class="forgot">
+                Forgotten password?
+            </a>
+
+            <button type="button" class="create-btn">
+                Create new account
+            </button>
+
+            <div class="meta">
+                <span class="meta-symbol">∞</span> Meta
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>

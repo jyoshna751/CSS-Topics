@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Display Properties</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: lightcoral;
+            margin: 0;
+        }
+
+        nav {
+            display: flex;
+            justify-content: flex-end;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        nav div {
+            display: inline-block;
+            background-color: white;
+            padding: 12px 20px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <div class="box1">HOME</div>
+        <div class="box2">ABOUT</div>
+        <div class="box3">GALLERY</div>
+        <div class="box4">CONTACT</div>
+    </nav>
+</body>
+</html>

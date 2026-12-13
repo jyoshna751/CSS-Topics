@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo Classes</title>
+    <style>
+        a:link{
+            color: red;
+        }
+        a:visited{
+            color: green;
+        }
+        a:hover{
+            text-decoration: none;
+        }
+        a:active{
+            color: blue;
+        }
+        p{
+            margin-left: 500px;
+            margin-top: 50px;
+        }
+        input{
+            margin-left: 500px;
+            background-color: aqua;
+            border: none;
+            
+            
+        }
+        input:focus{
+            border: none;
+            outline: none;
+            border-bottom: 1px solid black;
+        }
+
+    </style>
+</head>
+<body>
+    <p>Find additional information from <a href="#">click</a>.</p>
+    <input type="text" placeholder="Enter your username" />
+        <button>Submit</button>
+    
+</body>
+</html>

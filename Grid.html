@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <title>Chess Board</title>
+    <style>
+        h2{
+            margin-left: 700px;
+            margin-top: 20px;
+        }
+         .container{
+            width:400px;
+            display:grid;
+            grid-template-columns: repeat(8,1fr);
+            grid-template-rows: repeat(8,1fr);
+            margin-left: 500px;
+            margin-top: 20px;
+            background-color: black;
+        }
+         .container>div{
+            width: 50px;
+            height: 50px;
+            border: 1px solid black;
+            padding: 10px;
+            background-color: white;
+        }
+       
+        .container div:nth-child(16n+9),
+        .container div:nth-child(16n+11),
+        .container div:nth-child(16n+13),
+        .container div:nth-child(16n+15),
+        .container div:nth-child(16n+2),
+        .container div:nth-child(16n+4),
+        .container div:nth-child(16n+6),
+        .container div:nth-child(16n+8){
+            background-color: black;
+            opacity: 0.8;
+
+        }
+        i{
+            color: gray;
+            height: 50px;
+            width: 50px;
+            font-size: 28px;
+            align-items: center;
+            line-height: 60px;
+        }
+            
+
+    
+
+    </style>
+</head>
+<body>
+    <h2>CHESS BOARD</h2>
+
+
+
+ <div class="container">
+    <div><i class="fa-solid fa-chess-rook"></i></div>
+    <div><i class="fa-solid fa-chess-knight" ></i></div>
+    <div><i class="fa-solid fa-chess-bishop"></i></div>
+    <div> <i class="fa-solid fa-chess-king"></i></div>
+    <div><i class="fa-solid fa-chess-queen"></i></div>
+    <div><i class="fa-solid fa-chess-bishop"></i></div>
+    <div><i class="fa-solid fa-chess-knight"></i></div>
+    <div><i class="fa-solid fa-chess-rook"></i></div>
+    <div><i class="fa-solid fa-chess-pawn"></i></div>
+    <div><i class="fa-solid fa-chess-pawn"></i></div>
+    <div><i class="fa-solid fa-chess-pawn"></i></div>
+    <div><i class="fa-solid fa-chess-pawn"></i></div>
+    <div><i class="fa-solid fa-chess-pawn"></i></div>
+    <div><i class="fa-solid fa-chess-pawn"></i></div>
+    <div><i class="fa-solid fa-chess-pawn"></i></div>
+    <div><i class="fa-solid fa-chess-pawn"></i></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div><i class="fa-regular fa-chess-pawn"></i></div>
+    <div><i class="fa-regular fa-chess-pawn"></i></div>
+    <div><i class="fa-regular fa-chess-pawn"></i></div>
+    <div><i class="fa-regular fa-chess-pawn"></i></div>
+    <div><i class="fa-regular fa-chess-pawn"></i></div>
+    <div><i class="fa-regular fa-chess-pawn"></i></div>
+    <div><i class="fa-regular fa-chess-pawn"></i></div>
+    <div><i class="fa-regular fa-chess-pawn"></i></div>
+    <div><i class="fa-regular fa-chess-rook"></i></div>
+    <div><i class="fa-regular fa-chess-knight" ></i></div>
+    <div><i class="fa-regular fa-chess-bishop"></i></div>
+    <div><i class="fa-regular fa-chess-king"></i></div>
+    <div><i class="fa-regular fa-chess-queen"></i></div>
+    <div><i class="fa-regular fa-chess-bishop"></i></div>
+    <div><i class="fa-regular fa-chess-knight" ></i></div>
+    <div><i class="fa-regular fa-chess-rook"></i></div>
+   
+ </div>
+ </body>
+ 
+</html>

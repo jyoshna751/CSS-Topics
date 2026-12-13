@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo Elements</title>
+    <style>
+        p::first-letter{
+            color: blue;
+            font-size: 40px;
+        }
+        p::first-line{
+            color: brown;
+        }
+        h2::before{
+            content: '#';
+        }
+        h2::after{
+            content: '*';
+        }
+        p::selection{
+            color: white;
+            background-color: white;
+        }
+        h2{
+            margin-left: 500px;
+            margin-top: 200px;
+        }
+        p{
+            margin-left: 450px;
+        }
+        input::placeholder{
+            text-transform: uppercase;
+            color: black;
+
+        }
+        input{
+            margin-left: 550px;
+        }
+
+    </style>
+</head>
+<body>
+    <h2>Welcome to Pink Petals Cafe</h2>
+
+<p>
+    Enjoy delicious coffee, tasty cakes
+    and beautiful moments with us.
+</p>
+
+<input type="text" placeholder="Search coffee">
+    
+</body>
+</html>
